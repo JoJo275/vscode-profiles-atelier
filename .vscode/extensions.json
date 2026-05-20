@@ -1,0 +1,134 @@
+{
+  // ═══════════════════════════════════════════════════════════════
+  //  Full-Stack Web Dev — Extension Recommendations (v2.0)
+  //
+  //  Grouped by purpose. All current entries are preserved; new
+  //  picks live under the "✨ New Recommendations" section at the
+  //  bottom so they're easy to review.
+  //
+  //  Install all at once (PowerShell):
+  //    (Get-Content .vscode/extensions.json -Raw) `
+  //      | Select-String -AllMatches '"([a-zA-Z0-9-]+\.[a-zA-Z0-9._-]+)"' `
+  //      | ForEach-Object { $_.Matches } `
+  //      | ForEach-Object { code --install-extension $_.Groups[1].Value }
+  // ═══════════════════════════════════════════════════════════════
+  "recommendations": [
+    // ── Theme & Icons ─────────────────────────────────────────
+    "robbowen.synthwave-vscode", // SynthWave '84 neon theme (base look)
+    "pkief.material-icon-theme", // File/folder icons
+    "miguelsolorio.fluent-icons", // Product icon theme
+
+    // ── AI / Editor Intelligence ──────────────────────────────
+    // (Copilot itself is installed at the user level — listed for
+    //  parity when sharing this workspace.)
+    "aaron-bond.better-comments", // // TODO, // !, // ?, // * highlights
+
+    // ── Python ────────────────────────────────────────────────
+    "ms-python.python", // Core Python language support
+    "ms-python.vscode-pylance", // Fast type-aware IntelliSense
+    "ms-python.debugpy", // Debugger
+    "ms-python.vscode-python-envs", // venv/conda picker UI
+    "charliermarsh.ruff", // Lint + format (replaces black/isort/flake8)
+
+    // ── JavaScript / TypeScript / React ───────────────────────
+    "dbaeumer.vscode-eslint", // ESLint integration
+    "esbenp.prettier-vscode", // Prettier formatter
+    "dsznajder.es7-react-js-snippets", // rfc, useState, etc. snippets
+    "meganrogge.template-string-converter", // Auto `${}` in template strings
+    "wix.vscode-import-cost", // Inline import bundle size
+
+    // ── HTML / CSS / Tailwind ─────────────────────────────────
+    "bradlc.vscode-tailwindcss", // Tailwind IntelliSense
+    "ecmel.vscode-html-css", // CSS class autocompletion in HTML
+    "formulahendry.auto-close-tag", // Auto-close </tags>
+    "formulahendry.auto-rename-tag", // Rename paired tag
+    "stylelint.vscode-stylelint", // Stylelint
+    "kamikillerto.vscode-colorize", // Inline colour swatches
+    "naumovs.color-highlight", // Highlights CSS colours in any file
+
+    // ── Path / Import Helpers ─────────────────────────────────
+    "christian-kohler.npm-intellisense", // Autocomplete npm modules in import
+    "christian-kohler.path-intellisense", // Filesystem path autocompletion
+
+    // ── Data Formats (JSON / YAML / TOML / SQL / CSV / .env) ──
+    "tamasfe.even-better-toml", // TOML w/ schema validation
+    "redhat.vscode-yaml", // YAML + schemastore.org
+    "mikestead.dotenv", // .env syntax highlighting
+    "mtxr.sqltools", // SQL client
+    "mtxr.sqltools-driver-sqlite", // SQLite driver for SQLTools
+    "inferrinizzard.prettier-sql-vscode", // SQL formatter
+    "mechatroner.rainbow-csv", // Coloured CSV columns
+
+    // ── Markdown / Docs ───────────────────────────────────────
+    "yzhang.markdown-all-in-one", // TOC, shortcuts, list helpers
+    "shd101wyy.markdown-preview-enhanced", // Rich preview (mermaid, KaTeX…)
+    "bierner.markdown-mermaid", // Mermaid in built-in preview
+    "kyuukab.markclick-md", // Click checkboxes in editor
+    "davidanson.vscode-markdownlint", // Lint markdown style
+
+    // ── Git ───────────────────────────────────────────────────
+    "eamodio.gitlens", // Blame, history, AI
+    "mhutchie.git-graph", // Visual branch graph
+
+    // ── DevOps / Containers / CI ──────────────────────────────
+    "ms-azuretools.vscode-containers", // Modern container UI
+    "ms-azuretools.vscode-docker", // Docker (legacy, still useful)
+    "ms-vscode-remote.remote-containers", // Dev Containers
+    "github.vscode-github-actions", // GitHub Actions workflow support
+    "task.vscode-task", // Taskfile.yml runner
+
+    // ── Live Preview / HTTP ───────────────────────────────────
+    "ms-vscode.live-server", // Microsoft Live Preview
+    "ritwickdey.liveserver", // Classic Live Server
+    "humao.rest-client", // .http requests
+
+    // ── DX / Visual Cues ──────────────────────────────────────
+    "usernamehw.errorlens", // Inline error/warning text
+    "oderwat.indent-rainbow", // Coloured indent guides
+    "sirtori.indenticator", // Active indent line highlight
+    "gruntfuggly.todo-tree", // TODO/FIXME sidebar tree
+    "wayou.vscode-todo-highlight", // Highlight TODOs inline
+    "streetsidesoftware.code-spell-checker", // Spell check identifiers/comments
+    "editorconfig.editorconfig", // .editorconfig support
+
+    // ───────────────────────────────────────────────────────────
+    //  ✨ New Recommendations (added in this pass)
+    // ───────────────────────────────────────────────────────────
+
+    // GitHub PRs & Issues directly in the sidebar — complements GitLens.
+    "github.vscode-pull-request-github",
+
+    // Runtime logs & errors inline next to the code that produced them.
+    // Huge speedup for Node/React debugging without spamming the console.
+    "wallabyjs.console-ninja",
+
+    // Shows latest npm/yarn package versions inline in package.json
+    // and one-click bumps.
+    "pflannery.vscode-versionlens",
+
+    // Test runners with first-class UI panels:
+    "vitest.explorer", // Vitest Test Explorer
+    "ms-playwright.playwright", // Playwright tests + codegen
+
+    // ORM / API helpers common in full-stack stacks:
+    "prisma.prisma", // Prisma schema IntelliSense
+    "graphql.vscode-graphql", // GraphQL syntax + ops
+    "graphql.vscode-graphql-syntax", // GraphQL syntax-only (lightweight)
+
+    // MongoDB explorer + playground (skip if you don't use Mongo).
+    "mongodb.mongodb-vscode",
+
+    // Browser DevTools embedded in VS Code:
+    "ms-edgedevtools.vscode-edge-devtools",
+
+    // Pair / mob programming:
+    "ms-vsliveshare.vsliveshare",
+
+    // Quality-of-life:
+    "alefragnani.bookmarks", // Toggle bookmarks across files
+    "kisstkondoros.vscode-gutter-preview", // Image/colour preview in gutter
+    "wmaurer.change-case", // camel/snake/kebab/PascalCase convert
+    "tobermory.es6-string-html", // Syntax highlight in html`` templates
+    "vivaxy.vscode-conventional-commits" // Guided Conventional Commit messages
+  ]
+}
